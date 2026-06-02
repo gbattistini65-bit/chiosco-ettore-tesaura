@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Vera Piadina Romagnola</title>
+    <style>
+        :root {
+            --primary: #e67e22; /* Giallo/Arancione piadina */
+            --dark: #2c3e50;
+            --light: #fdfefe;
+            --bg-creme: #fcf8f2;
+        }
+        
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        body { background-color: var(--bg-creme); color: var(--dark); line-height: 1.6; }
+        
+        header { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1200&auto=format&fit=crop') no-repeat center center/cover; height: 50vh; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; }
+        
+        header h1 { font-size: 2.8rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        header p { font-size: 1.2rem; margin-bottom: 20px; font-style: italic; }
+        
+        .btn { display: inline-block; background-color: var(--primary); color: white; padding: 12px 24px; text-decoration: none; border-radius: 30px; font-weight: bold; font-size: 1.1rem; transition: 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: none; cursor: pointer; }
+        .btn:hover { background-color: #d35400; transform: translateY(-2px); }
+        
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        
+        section { margin-bottom: 30px; background: white; padding: 25px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        
+        h2 { color: var(--primary); margin-bottom: 20px; border-bottom: 2px solid var(--bg-creme); padding-bottom: 10px; font-size: 1.6rem; }
+        
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; }
+        @media (max-width: 600px) { .info-grid { grid-template-columns: 1fr; } .btn-call, .btn-secondary { width: 100%; text-align: center; } }
+        
+        .menu-item { display: flex; justify-content: space-between; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px dashed #ddd; }
+        .menu-item h3 { font-size: 1.1rem; }
+        .menu-item p { font-size: 0.9rem; color: #7f8c8d; }
+        .price { font-weight: bold; color: var(--primary); font-size: 1.1rem; }
+        
+        .cta-buttons { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+        .btn-secondary { background-color: #27ae60; }
+        .btn-secondary:hover { background-color: #219653; }
+        
+        footer { text-align: center; padding: 30px 20px; color: #7f8c8d; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Chiosco piadina romagnola Ettore e Tesaura
+</h1>
+        <p>Tradizione romagnola cotta sulla lastra</p>
+        <a href="#menu" class="btn">Guarda il Menu</a>
+    </header>
+
+    <div class="container">
+        
+        <section id="info">
+            <h2>Orari & Contatti</h2>
+            <div class="info-grid">
+                <div>
+                  <p><strong>🕒 Orari di Apertura:</strong></p>
+<p><strong>Feriali tranne lunedi:</strong> 11:00 - 13:30 / 15:30 - 22:00</p>
+<p><strong>Sabato, Domenica e Festivi:</strong> 15:00 - 19:30 / 15:30 - 22:00</p>
+<p><strong>Chiusura:</strong> Lunedì</p>
+                </div>
+                <div>
+                    <p><strong>📍 Indirizzo:</strong></p>
+                    <p>403 Viale Guglielmo Oberdan</p>
+                    <p>Cesena (FC)</p>
+                </div>
+            </div>
+            
+            <div class="cta-buttons">
+                <a href="tel:+390547610332" class="btn btn-call">📞 Chiama e Ordina</a>
+                
+                <a href="https://www.google.com/maps/place/Chiosco+piadina+romagnola+Ettore+e+Tesaura/@44.1403967,12.2536525,3a,71.1y,56.75h,87.29t/data=!3m7!1e1!3m5!1s793J-YOdCx9KqCbpZ29azQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D2.7053234020024632%26panoid%3D793J-YOdCx9KqCbpZ29azQ%26yaw%3D56.74807677190547!7i16384!8i8192!4m10!1m2!2m1!1sPiadineria+Il+Chiosco+di+Pierina+Cesena!3m6!1s0x132ca4ccc411e9c1:0x431bb616ae675abe!8m2!3d44.140464!4d12.2537642!15sCidQaWFkaW5lcmlhIElsIENoaW9zY28gZGkgUGllcmluYSBDZXNlbmFaKSIncGlhZGluZXJpYSBpbCBjaGlvc2NvIGRpIHBpZXJpbmEgY2VzZW5hkgEKcmVzdGF1cmFudJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQycFdjMDR5U21aWU1sWkVZMFZPUms0d1ZuaFZNRmt6WkRBd2VGWkhZeEFC4AEA-gEECFwQOg!16s%2Fg%2F11crtscph3?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D">📍 Apri su Maps</a>
+            </div>
+        </section>
+
+      <section id="menu">
+            <h2>Piadine Farcite</h2>
+            <div class="legend">Prezzi indicati come: <strong>Intera / Mezza</strong><br>Supplemento farcitura extra: 0,90 / 0,65</div>
+            
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">Prosciutto Crudo</span><span class="price">3,70 / 1,90</span></div>
+                <div class="menu-item"><span class="name">Prosciutto Cotto</span><span class="price">3,60 / 1,85</span></div>
+                <div class="menu-item"><span class="name">Salame</span><span class="price">3,60 / 1,85</span></div>
+                <div class="menu-item"><span class="name">Mortadella</span><span class="price">3,60 / 1,85</span></div>
+                <div class="menu-item"><span class="name">Salame Piccante</span><span class="price">3,60 / 1,85</span></div>
+                <div class="menu-item"><span class="name">Coppa</span><span class="price">3,60 / 1,85</span></div>
+                <div class="menu-item"><span class="name">Pancetta</span><span class="price">3,50 / 1,80</span></div>
+                <div class="menu-item"><span class="name">Porchetta</span><span class="price">4,00 / 2,05</span></div>
+                <div class="menu-item"><span class="name">Bresaola</span><span class="price">4,20 / 2,15</span></div>
+                
+                <div class="menu-item"><span class="name">Formaggio Dolce</span><span class="price">3,60 / 1,85</span></div>
+                <div class="menu-item"><span class="name">Formaggio Pecorino</span><span class="price">3,70 / 1,90</span></div>
+                <div class="menu-item"><span class="name">Formaggio al Tartufo</span><span class="price">4,30 / 2,20</span></div>
+                <div class="menu-item"><span class="name">Casatella</span><span class="price">3,60 / 1,90</span></div>
+            </div>
+
+            <h3 class="sub-cat">Combinazioni con Prosciutto</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">... e Formaggio</span><span class="price">4,20 / 2,15</span></div>
+                <div class="menu-item"><span class="name">... e Form. Pecorino</span><span class="price">4,30 / 2,20</span></div>
+                <div class="menu-item"><span class="name">... e Form. al Tartufo</span><span class="price">4,90 / 2,50</span></div>
+                <div class="menu-item"><span class="name">... e Casatella</span><span class="price">4,10 / 2,10</span></div>
+            </div>
+
+            <h3 class="sub-cat">Combinazioni con Salame</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">... e Formaggio</span><span class="price">4,20 / 2,15</span></div>
+                <div class="menu-item"><span class="name">... e Form. Pecorino</span><span class="price">4,30 / 2,20</span></div>
+                <div class="menu-item"><span class="name">... e Form. al Tartufo</span><span class="price">4,50 / 2,30</span></div>
+                <div class="menu-item"><span class="name">... e Casatella</span><span class="price">4,10 / 2,10</span></div>
+            </div>
+
+            <h3 class="sub-cat">Combinazioni con Mortadella</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">... e Formaggio</span><span class="price">4,10 / 2,10</span></div>
+                <div class="menu-item"><span class="name">... e Form. Pecorino</span><span class="price">4,20 / 2,15</span></div>
+                <div class="menu-item"><span class="name">... e Form. al Tartufo</span><span class="price">4,40 / 2,25</span></div>
+                <div class="menu-item"><span class="name">... e Casatella</span><span class="price">4,00 / 2,05</span></div>
+            </div>
+
+            <h3 class="sub-cat">Combinazioni con Coppa</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">... e Formaggio</span><span class="price">4,20 / 2,15</span></div>
+                <div class="menu-item"><span class="name">... e Form. Pecorino</span><span class="price">4,30 / 2,20</span></div>
+                <div class="menu-item"><span class="name">... e Form. al Tartufo</span><span class="price">4,50 / 2,30</span></div>
+                <div class="menu-item"><span class="name">... e Casatella</span><span class="price">4,10 / 2,10</span></div>
+            </div>
+
+            <h3 class="sub-cat">Combinazioni con Pancetta</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">... e Formaggio</span><span class="price">4,20 / 2,15</span></div>
+                <div class="menu-item"><span class="name">... e Form. Pecorino</span><span class="price">4,30 / 2,20</span></div>
+                <div class="menu-item"><span class="name">... e Form. al Tartufo</span><span class="price">4,50 / 2,30</span></div>
+                <div class="menu-item"><span class="name">... e Casatella</span><span class="price">4,00 / 2,05</span></div>
+            </div>
+
+            <h3 class="sub-cat">Combinazioni con Porchetta</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">... e Formaggio</span><span class="price">4,60 / 2,35</span></div>
+                <div class="menu-item"><span class="name">... e Form. Pecorino</span><span class="price">4,70 / 2,40</span></div>
+                <div class="menu-item"><span class="name">... e Form. al Tartufo</span><span class="price">4,90 / 2,50</span></div>
+                <div class="menu-item"><span class="name">... e Casatella</span><span class="price">4,40 / 2,25</span></div>
+            </div>
+
+            <h3 class="sub-cat">Combinazioni con Bresaola</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">... e Formaggio</span><span class="price">4,80 / 2,45</span></div>
+                <div class="menu-item"><span class="name">... e Form. Pecorino</span><span class="price">4,90 / 2,50</span></div>
+                <div class="menu-item"><span class="name">... e Form. al Tartufo</span><span class="price">5,20 / 2,65</span></div>
+                <div class="menu-item"><span class="name">... e Casatella</span><span class="price">4,60 / 2,35</span></div>
+            </div>
+
+            <h3 class="sub-cat">Combinazioni con Cotto</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">... e Formaggio</span><span class="price">4,20 / 2,15</span></div>
+                <div class="menu-item"><span class="name">... e Form. Pecorino</span><span class="price">4,30 / 2,20</span></div>
+                <div class="menu-item"><span class="name">... e Form. al Tartufo</span><span class="price">4,90 / 2,50</span></div>
+                <div class="menu-item"><span class="name">... e Casatella</span><span class="price">4,10 / 2,10</span></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Crescioni & Specialità</h2>
+            <div class="legend">Crescioni formato Mignon: <strong>€ 1,60</strong></div>
+            
+            <h3 class="sub-cat">I Crescioni</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">Erbe</span><span class="price">2,70</span></div>
+                <div class="menu-item"><span class="name">Mozzarella-Pomodoro</span><span class="price">2,70</span></div>
+                <div class="menu-item"><span class="name">Zucca-Patate</span><span class="price">2,70</span></div>
+                <div class="menu-item"><span class="name">Nutella</span><span class="price">2,70</span></div>
+                <div class="menu-item"><span class="name">Erbe-Salsiccia</span><span class="price">3,10</span></div>
+                <div class="menu-item"><span class="name">Erbe-Cotechino</span><span class="price">3,10</span></div>
+                <div class="menu-item"><span class="name">Mozz.-Pom.-Salsiccia</span><span class="price">3,10</span></div>
+                <div class="menu-item"><span class="name">Mozz.-Pom.-Cotto-Funghi</span><span class="price">3,10</span></div>
+                <div class="menu-item"><span class="name">Mozzarella-Pom.-Melanzane</span><span class="price">3,10</span></div>
+                <div class="menu-item"><span class="name">Tonno-Cipolla</span><span class="price">3,10</span></div>
+                <div class="menu-item"><span class="name">Zucca-Patata-Salsiccia</span><span class="price">3,10</span></div>
+                <div class="menu-item"><span class="name">Erbe-Crudo-Mozzarella</span><span class="price">3,20</span></div>
+                <div class="menu-item"><span class="name">Erbe-Gorgonzola</span><span class="price">3,20</span></div>
+                <div class="menu-item"><span class="name">Formaggio-Rucola</span><span class="price">3,20</span></div>
+                <div class="menu-item"><span class="name">4 Formaggi</span><span class="price">3,20</span></div>
+                <div class="menu-item"><span class="name">Mozzarella-Wurstel</span><span class="price">3,20</span></div>
+                <div class="menu-item"><span class="name">Mozz.-Salsiccia-Cipolla</span><span class="price">3,20</span></div>
+                <div class="menu-item"><span class="name">Diavola</span><span class="price">3,20</span></div>
+                <div class="menu-item"><span class="name">Mozz.-Cotto-Funghi-Form.</span><span class="price">3,20</span></div>
+            </div>
+
+            <h3 class="sub-cat">Le Specialità</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">Piadina con Salsiccia</span><span class="price">4,50</span></div>
+                <div class="menu-item"><span class="name">Salsiccia con Farcitura</span><span class="price">5,00</span></div>
+                <div class="menu-item"><span class="name">Schiacciatina</span><span class="price">0,70</span></div>
+                <div class="menu-item"><span class="name">Rotolo (Crudo, Squacq., Rucola)</span><span class="price">4,00</span></div>
+            </div>
+            <p style="font-size: 0.85rem; color: #7f8c8d; margin-top: 10px; text-align: center;">Supplemento altra farcitura dipendente dal tipo</p>
+        </section>
+
+        <section>
+            <h2>Banco & Bibite</h2>
+            
+            <h3 class="sub-cat">Vendita al Banco (Prezzi all'etto - x hg)</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">Prosciutto</span><span class="price">2,80</span></div>
+                <div class="menu-item"><span class="name">Salame</span><span class="price">2,60</span></div>
+                <div class="menu-item"><span class="name">Porchetta</span><span class="price">2,80</span></div>
+                <div class="menu-item"><span class="name">Mortadella</span><span class="price">2,10</span></div>
+                <div class="menu-item"><span class="name">Pancetta</span><span class="price">2,10</span></div>
+                <div class="menu-item"><span class="name">Coppa</span><span class="price">2,20</span></div>
+                <div class="menu-item"><span class="name">Speck</span><span class="price">4,00</span></div>
+                
+                <div class="menu-item"><span class="name">Formaggio Dolce</span><span class="price">2,10</span></div>
+                <div class="menu-item"><span class="name">Formaggio Pecorino</span><span class="price">2,30</span></div>
+                <div class="menu-item"><span class="name">Formaggio al Tartufo</span><span class="price">3,30</span></div>
+                <div class="menu-item"><span class="name">Casatella</span><span class="price">2,00</span></div>
+                <div class="menu-item"><span class="name">Emmental</span><span class="price">1,90</span></div>
+                <div class="menu-item"><span class="name">Formaggi aromatizzati</span><span class="price">2,40</span></div>
+                <div class="menu-item"><span class="name">Erbe</span><span class="price">2,20</span></div>
+                <div class="menu-item"><span class="name">Macinato</span><span class="price">2,40</span></div>
+            </div>
+
+            <h3 class="sub-cat">Bevande</h3>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="name">Acqua</span><span class="price">1,00</span></div>
+                <div class="menu-item"><span class="name">CocaCola</span><span class="price">2,00</span></div>
+                <div class="menu-item"><span class="name">CocaCola 50cl</span><span class="price">2,50</span></div>
+                <div class="menu-item"><span class="name">Fanta (lattina)</span><span class="price">2,00</span></div>
+                <div class="menu-item"><span class="name">Fanta (bottiglia)</span><span class="price">2,50</span></div>
+                <div class="menu-item"><span class="name">Sprite</span><span class="price">2,00</span></div>
+                <div class="menu-item"><span class="name">Thè (lattina)</span><span class="price">2,20</span></div>
+                <div class="menu-item"><span class="name">Thè (bottiglia)</span><span class="price">2,50</span></div>
+                <div class="menu-item"><span class="name">Succhi di Frutta</span><span class="price">2,50</span></div>
+                
+                <div class="menu-item"><span class="name">Birra Beck's 33cl</span><span class="price">2,20</span></div>
+                <div class="menu-item"><span class="name">Birra Moretti 33cl</span><span class="price">2,50</span></div>
+                <div class="menu-item"><span class="name">Birra Ceres</span><span class="price">3,80</span></div>
+                <div class="menu-item"><span class="name">Birra Moretti 66cl</span><span class="price">3,80</span></div>
+                <div class="menu-item"><span class="name">Vino (Bicchiere)</span><span class="price">1,50</span></div>
+                <div class="menu-item"><span class="name">Vino (Bottiglia 0,75l)</span><span class="price">4,50</span></div>
+            </div>
+        </section>
+      
+    </div>
+
+ <footer>
+     <p>© 2026 Chiosco Piadina Romagnola Ettore e Tesaura.</p> 
+ </footer>
+
+</body>
+</html>
